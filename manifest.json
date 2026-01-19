@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Doom Scroll Blocker",
+  "version": "1.0",
+  "description": "Bloque le doom scrolling sur LinkedIn après avoir scrollé l'équivalent d'une page",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.linkedin.com/*"],
+      "js": ["blocker.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

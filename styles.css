@@ -1,0 +1,69 @@
+#doom-scroll-blocker {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.dsb-content {
+  text-align: center;
+  color: white;
+  padding: 40px;
+  max-width: 500px;
+}
+
+.dsb-content h1 {
+  font-size: 72px;
+  margin: 0 0 20px 0;
+  color: #ff4444;
+  text-shadow: 0 0 20px rgba(255, 68, 68, 0.5);
+}
+
+.dsb-content p {
+  font-size: 24px;
+  margin: 10px 0;
+  color: #cccccc;
+}
+
+.dsb-btn {
+  margin: 10px;
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dsb-btn-primary {
+  background: #0a66c2;
+  color: white;
+}
+
+.dsb-btn-primary:hover {
+  background: #004182;
+  transform: scale(1.05);
+}
+
+.dsb-btn-secondary {
+  background: transparent;
+  color: #888;
+  border: 1px solid #444;
+}
+
+.dsb-btn-secondary:hover {
+  background: #333;
+  color: #aaa;
+}
